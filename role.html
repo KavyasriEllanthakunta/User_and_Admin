@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Select Role</title>
+  <!-- <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial;
+      background: #f2f2f2;
+    }
+    .box {
+      background: white;
+      padding: 30px;
+      text-align: center;
+      border-radius: 8px;
+    }
+    button {
+      width: 150px;
+      padding: 10px;
+      margin: 10px;
+      cursor: pointer;
+    }
+  </style> -->
+  <style>
+  body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    /* Medium Dark Gradient */
+    background: linear-gradient(135deg, #1f4037, #99f2c8);
+  }
+
+  .box {
+    width: 320px;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+
+    /* Glassmorphism */
+    background: rgba(255, 255, 255, 0.22);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  }
+
+  .box h2 {
+    color: #ffffff;
+    margin-bottom: 30px;
+    font-size: 22px;
+    letter-spacing: 1px;
+  }
+
+  button {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border-radius: 14px;
+    border: none;
+    cursor: pointer;
+
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+
+    background: rgba(255, 255, 255, 0.28);
+    backdrop-filter: blur(10px);
+
+    transition: all 0.3s ease;
+  }
+
+  button:hover {
+    background: rgba(255, 255, 255, 0.4);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+  }
+
+  button:active {
+    transform: scale(0.97);
+  }
+</style>
+
+</head>
+<body>
+
+  <div class="box">
+    <h2>Select Role</h2>
+
+    <button onclick="goAdmin()">Admin</button>
+    <button onclick="goUser()">User</button>
+  </div>
+
+  <script>
+    function goAdmin() {
+      // redirect to ADMIN page
+      window.location.href = "index.html";
+    }
+
+    function goUser() {
+      // redirect to USER page
+      window.location.href = "index1.html";
+    }
+  </script>
+
+</body>
+</html>
+
+

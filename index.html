@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin</title>
+    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body onload="checkAccess(['ADMIN'])">
+
+
+  <!-- CENTER FORM -->
+  <div class="form-glass">
+    <h2>🎓 Student Admin Portal</h2>
+
+    <input type="hidden" id="id">
+
+    <div class="form-group">
+      <label>Name</label>
+      <input type="text" id="name" placeholder="Enter student name">
+    </div>
+
+    <div class="form-group">
+      <label>Image URL</label>
+      <input type="text" id="image" placeholder="Enter image link">
+    </div>
+
+    <button class="save-btn" onclick="saveData()">Save Data</button>
+      <a href="./index1.html" class="nav-btn">Go to User Portal</a>
+  </div>
+
+  <!-- DATA BELOW FORM -->
+  <div id="container" class="data-list"></div>
+
+
+
+  <script src="./index.js"></script>
+</body>
+
+
+</html>
+
+
+
+
+
+
+
+
+<!-- 
+// <p>ID : ${student.id}</p>
+        // <p>Name : ${student.name}</p>
+        // <image 
+        // <button id=deletebtn${student.id}>Delete</button>
+        // <button id=editbtn${student.id}>Edit</button>
+        <p><strong>ID:</strong> ${student.id}</p> -->
